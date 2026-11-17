@@ -14,8 +14,7 @@
       let
         python = pkgs.python3.withPackages (python-pkgs: with python-pkgs; [
           {% for dep in packages | split(pat=",") %}  {{ dep | trim }}
-          {% endfor %}];
-        ]);
+          {% endfor %}]);
       in {
         devShells.default = pkgs.mkShell {
           buildInputs = with pkgs; [
