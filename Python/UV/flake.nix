@@ -13,7 +13,7 @@
       perSystem = { pkgs, ... }: 
       {
         devShells.default = pkgs.mkShell {
-          buildInputs = with pkgs; [
+          nativeBuildInputs = with pkgs; [
             python3
             python313Packages.python-lsp-server
             uv  # Fast Python package installer and resolver

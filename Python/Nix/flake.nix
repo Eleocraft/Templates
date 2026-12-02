@@ -17,7 +17,7 @@
           {% endfor %}]);
       in {
         devShells.default = pkgs.mkShell {
-          buildInputs = with pkgs; [
+          nativeBuildInputs = with pkgs; [
             python
             luajitPackages.magick # for image
           ];
